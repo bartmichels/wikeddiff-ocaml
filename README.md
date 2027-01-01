@@ -10,10 +10,5 @@ returns a `Diff_engine.Comparison.t` — a stream of fragments, each marked as u
 deleted, a moved block, a mark left behind by one, or an elision. Presentation is the caller's.
 
 `Diff_engine.Diff_html.render` is the reference renderer: it turns a comparison into the same
-markup the original JavaScript emits, which is what the oracle below checks.
+markup the original JavaScript emits.
 
-## Validation
-
-Every lexer and the whole engine are checked against the original JavaScript. `test/oracle` runs
-Cacycle's `wikeddiff.js` under Node to record expected output for 436 lexer cases and 456 full
-comparisons; `dune runtest` replays those fixtures against the OCaml.
