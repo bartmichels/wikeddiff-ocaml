@@ -12,3 +12,8 @@ deleted, a moved block, a mark left behind by one, or an elision. Presentation i
 `Diff_engine.Diff_html.render` is the reference renderer: it turns a comparison into the same
 markup the original JavaScript emits.
 
+## Installation
+
+```
+opam pin add wikeddiff https://github.com/bartmichels/wikeddiff-ocaml.git#v1.0.0
+```
