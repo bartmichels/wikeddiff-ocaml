@@ -373,7 +373,7 @@ let letter_or_digit_ranges =
     (0xFFDA, 0xFFDC);
   |]
 
-let codepoint_is_in_sorted_ranges ranges codepoint =
+let codepoint_is_in_sorted_ranges (ranges : (int * int) array) (codepoint : int) =
   let rec search low_index high_index =
     if low_index > high_index then false
     else
