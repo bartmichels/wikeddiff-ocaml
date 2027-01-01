@@ -107,8 +107,9 @@ let check_variant variant () =
   List.iter
     (fun case ->
       let produced =
-        Diff_engine.Engine.diff ~settings:case.settings ~old_text:case.old_text
-          ~new_text:case.new_text
+        Diff_engine.Diff_html.render ~settings:case.settings
+          (Diff_engine.Engine.compare ~settings:case.settings ~old_text:case.old_text
+             ~new_text:case.new_text)
       in
       Alcotest.(check string) (describe_case case) case.expected_html produced)
     selected
