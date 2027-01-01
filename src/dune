@@ -1,0 +1,3 @@
+(library
+ (name diff_engine)
+ (public_name wikeddiff))

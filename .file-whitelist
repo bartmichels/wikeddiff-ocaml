@@ -1,0 +1,25 @@
+.file-whitelist
+.gitignore
+.ocamlformat
+LICENSE
+README.md
+dune
+dune-project
+*.opam
+src/
+    dune
+    *.ml
+    *.mli
+test/
+    unit/
+        dune
+        *.ml
+        *.mli
+    oracle/
+        *.js
+    fixtures/
+        *.txt
+.github/
+    dependabot.yml
+    workflows/
+        *.yml

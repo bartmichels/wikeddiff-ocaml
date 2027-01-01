@@ -1,0 +1,7 @@
+version = 0.30.0
+profile = conventional
+margin = 100
+parse-docstrings = true
+wrap-comments = false
+exp-grouping = preserve
+break-infix = fit-or-vertical
